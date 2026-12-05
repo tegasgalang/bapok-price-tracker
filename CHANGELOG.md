@@ -15,7 +15,7 @@ All notable changes to this project are documented here. The format follows
   when a series moves at least that much, for cron/monitoring use.
 - stdin input via `-`, atomic `--output` writes, `--verbose` logging.
 - Summary statistics per series: observations, min, max, average.
-- CI (Python 3.10–3.13, Ruff, Mypy), Dockerfile (non-root), MIT license.
+- Dockerfile (non-root) and MIT license.
 
 ### Changed
 - Prices are handled as `Decimal` instead of `float`.

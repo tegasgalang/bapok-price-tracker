@@ -14,7 +14,7 @@ pip install -e ".[dev]"
 
 ## Checks
 
-Run all of these before opening a pull request; CI runs the same checks.
+Run all of these before opening a pull request.
 
 ```bash
 python -m unittest discover -s tests -v

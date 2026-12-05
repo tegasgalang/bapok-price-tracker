@@ -1,6 +1,5 @@
 # Bapok Price Tracker
 
-[![CI](https://github.com/tegasgalang/bapok-price-tracker/actions/workflows/ci.yml/badge.svg)](https://github.com/tegasgalang/bapok-price-tracker/actions/workflows/ci.yml)
 [![Python](https://img.shields.io/badge/python-3.10%2B-blue)](pyproject.toml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
