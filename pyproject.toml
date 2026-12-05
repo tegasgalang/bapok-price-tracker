@@ -1,0 +1,47 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bapok-price-tracker"
+version = "1.0.0"
+description = "Summarise staple-food (bahan pokok) prices from CSV data: latest price, change, min/max/average, with Markdown/JSON/CSV reports and threshold alerts."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Tegas Galang" }]
+keywords = ["bahan-pokok", "prices", "csv", "cli", "indonesia"]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Environment :: Console",
+    "Intended Audience :: End Users/Desktop",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Utilities",
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["ruff>=0.6", "mypy>=1.11"]
+
+[project.scripts]
+bapok-price-tracker = "bapok_price_tracker.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/tegasgalang/bapok-price-tracker"
+Issues = "https://github.com/tegasgalang/bapok-price-tracker/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 88
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM"]
+
+[tool.mypy]
+python_version = "3.10"
+strict = true
+files = "src/bapok_price_tracker"
